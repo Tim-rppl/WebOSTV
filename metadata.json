@@ -1,0 +1,8 @@
+{
+  "name": "极光影视 TV",
+  "description": "LG webOS 1920×1080 大屏影视应用交互原型，支持遥控器方向键与点击操作，涵盖首页、频道筛选、内置拼音搜索、详情选集、全屏播放器、观看历史与设置诊断。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
